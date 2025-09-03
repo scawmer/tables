@@ -1,0 +1,39 @@
+<html>
+    <head><title>Tables in HTML.</title></head>
+
+    <body>
+        <table border="4">
+            <tr>
+                <th colspan="3" style="background-color: rgb(78, 170, 140);">Workout</th>
+            </tr>
+            
+            <tr>
+                <th>ARMS</th>
+                <th>CORE</th>
+                <th>LEGS</th>
+            </tr>
+
+            <tr>
+                <td>hammer curls</td>
+                <td>planks</td>
+                <td>leg press</td>
+            </tr>
+
+            <tr>
+                <td>bicep curls</td>
+                <td>russian twists</td>
+                <td>squats</td>
+            
+            </tr>
+                <td>lateral raises</td>
+                <td>mountain climbers</td>
+                <td>calf raises</td>
+            <tr>
+                <td>tricep dips</td>
+                <td>bicycle crunches</td>
+                <td>dead lifts</td>
+                
+            </tr>
+        </table>
+    </body>
+    </html>
